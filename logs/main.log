@@ -1,24 +1,30 @@
 Date of calling func: 2026-01-20
-Time of calling func: 06:32:37
+Time of calling func: 06:39:11
 Name of func: hello_world
 Args of func: args=(), kwargs={}
 Return result of func: Hello World
 ------------------------------
 Date of calling func: 2026-01-20
-Time of calling func: 06:32:37
+Time of calling func: 06:39:11
 Name of func: summator
 Args of func: args=(2, 2), kwargs={}
 Return result of func: 4
 ------------------------------
 Date of calling func: 2026-01-20
-Time of calling func: 06:32:37
+Time of calling func: 06:39:11
 Name of func: div
 Args of func: args=(6, 2), kwargs={}
 Return result of func: 3.0
 ------------------------------
 Date of calling func: 2026-01-20
-Time of calling func: 06:32:37
+Time of calling func: 06:39:11
 Name of func: summator
 Args of func: args=(4.3,), kwargs={'b': 2.2}
 Return result of func: 6.5
+------------------------------
+Date of calling func: 2026-01-20
+Time of calling func: 06:39:11
+Name of func: summator
+Args of func: args=(), kwargs={'a': 0, 'b': 0}
+Return result of func: 0
 ------------------------------

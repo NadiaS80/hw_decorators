@@ -8,7 +8,7 @@ def logger(old_function):
     @wraps(old_function)
     def new_function(*args, **kwargs):
         result_old_func = old_function(*args, **kwargs)
-        with open('main.log', 'a') as f:
+        with open(r'logs/main.log', 'a') as f:
             f.write(f'Date of calling func: {datetime.now().date()}\n')
             f.write(f'Time of calling func: {str(datetime.now().time())[:8]}\n')
             f.write(f'Name of func: {old_function.__name__}\n')
@@ -22,7 +22,7 @@ def logger(old_function):
 
 def test_1():
 
-    path = 'main.log'
+    path = r'logs/main.log'
     if os.path.exists(path):
         os.remove(path)
 

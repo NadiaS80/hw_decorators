@@ -24,7 +24,7 @@ def logger(path):
 
 
 def test_2():
-    paths = ('log_1.log', 'log_2.log', 'log_3.log')
+    paths = (r'logs/log_1.log', r'logs/log_2.log', r'logs/log_3.log')
 
     for path in paths:
         if os.path.exists(path):
