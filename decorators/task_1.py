@@ -5,6 +5,10 @@ import os
 
 
 def logger(old_function):
+    """
+    Decorator that logs function call details to a file.
+    Writes call date and time, function name, arguments, and return value.
+    """
     @wraps(old_function)
     def new_function(*args, **kwargs):
         result_old_func = old_function(*args, **kwargs)

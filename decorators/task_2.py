@@ -5,6 +5,11 @@ from datetime import datetime
 
 
 def logger(path):
+    """
+    Parameterized decorator that logs function call details to a file.
+    The log file path is passed as a decorator argument.
+    """
+
     def __logger(old_function):
         @wraps(old_function)
         def new_function(*args, **kwargs):
